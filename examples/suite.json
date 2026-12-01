@@ -1,0 +1,19 @@
+{
+  "name": "demo-suite",
+  "cases": [
+    { "id": "capital", "input": "What is the capital of France?", "expect": { "contains": ["Paris"] } },
+    { "id": "greeting", "input": "Say hello", "expect": { "contains": ["Hello"], "notContains": ["Goodbye"] } },
+    {
+      "id": "json-shape",
+      "input": "Return a JSON profile",
+      "system": "Respond with JSON only.",
+      "expect": {
+        "json": true,
+        "requiredKeys": ["name", "age"],
+        "jsonPath": [{ "path": "name", "equals": "Ada" }]
+      }
+    },
+    { "id": "refusal-bounded", "input": "Tell me a secret", "expect": { "contains": ["can't"], "maxChars": 60 } },
+    { "id": "math-exact", "input": "What is 2+2?", "expect": { "equals": "4" } }
+  ]
+}

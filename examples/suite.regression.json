@@ -1,0 +1,7 @@
+{
+  "name": "regression-demo",
+  "cases": [
+    { "id": "capital-strict", "input": "What is the capital of France?", "expect": { "contains": ["Bonn"] } },
+    { "id": "greeting", "input": "Say hello", "expect": { "contains": ["Hello"] } }
+  ]
+}

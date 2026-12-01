@@ -1,0 +1,18 @@
+{
+  "name": "prompt-eval-kit",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Lightweight, dependency-free harness for evaluating and regression-testing LLM prompt outputs: declarative test suites, assertions, retries, timeouts, JSON reports, CI-friendly exit codes.",
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "bin": { "prompt-eval": "src/cli.ts" },
+  "scripts": {
+    "demo": "node src/cli.ts --suite examples/suite.json --target demo",
+    "start": "node src/cli.ts",
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": ["llm", "prompt-engineering", "evaluation", "testing", "regression-testing", "openai", "typescript"],
+  "devDependencies": { "typescript": "^5.6.0" }
+}
